@@ -1,0 +1,31 @@
+{
+  "name": "Contact",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Contact full name"
+    },
+    "email": {
+      "type": "string",
+      "description": "Contact email"
+    },
+    "company": {
+      "type": "string",
+      "description": "Company name"
+    },
+    "status": {
+      "type": "string",
+      "enum": [
+        "lead",
+        "active",
+        "inactive"
+      ],
+      "default": "lead",
+      "description": "Contact status"
+    }
+  },
+  "required": [
+    "name"
+  ]
+}
